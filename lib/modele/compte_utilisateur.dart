@@ -12,6 +12,4 @@ class CompteUtilisateur {
     required this.email,
     required this.id,
   });
-
-
 }
